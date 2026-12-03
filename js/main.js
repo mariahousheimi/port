@@ -82,7 +82,9 @@
         image.classList.add("is-missing");
         image.style.display = "none";
       });
-      if (image.complete && image.naturalWidth === 0) image.dispatchEvent(new Event("error"));
+      if (image.hasAttribute("src") && image.complete && image.naturalWidth === 0) {
+        image.dispatchEvent(new Event("error"));
+      }
     });
   }
 
