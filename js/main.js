@@ -306,6 +306,7 @@
     gsap.from(".hero-copy > *", { y: 28, opacity: 0, duration: .85, stagger: .11, ease: "power3.out", delay: .7 });
     gsap.from(".portrait-column", { x: 35, opacity: 0, duration: 1, ease: "power3.out", delay: .85 });
     gsap.utils.toArray(".reveal").forEach((element) => {
+      if (element.parentElement?.classList.contains("hero-copy") || element.classList.contains("portrait-column")) return;
       gsap.from(element, {
         y: 38,
         opacity: 0,
@@ -315,6 +316,9 @@
         scrollTrigger: { trigger: element, start: "top 88%", once: true }
       });
     });
+    const refresh = () => ScrollTrigger.refresh();
+    if (document.readyState === "complete") refresh();
+    else window.addEventListener("load", refresh, { once: true });
   }
 
   function setupYear() {
