@@ -1,6 +1,6 @@
 window.PORTFOLIO_CONFIG = {
   name: "Maria Houcheimi",
-  headshot: "assets/images/headshot.jpg",
+  headshot: "assets/images/headshott.jpeg",
   phone: "+961 81 357 403",
   phoneHref: "tel:+96181357403",
   email: "mariahouchaimi8@gmail.com",
