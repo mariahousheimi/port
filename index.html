@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#838BCC">
+  <meta name="description" content="Portfolio of Maria Houcheimi, senior Computer Science student.">
+  <title>Maria Houcheimi | Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="loader" aria-hidden="true"><div class="loader-mark">MH</div></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="#hero" aria-label="Go to home">Maria Houcheimi<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#hero" class="active">About</a>
+        <a href="#reflection">Reflection</a>
+        <a href="#documents">Documents</a>
+        <a href="#skills">Skills</a>
+        <a href="#learning">Learning</a>
+        <a href="#wrn">WRN</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certificates</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="hero-aurora" aria-hidden="true"></div>
+      <div class="floating-symbol sym-code" aria-hidden="true">&lt;/&gt;</div>
+      <div class="floating-symbol sym-braces" aria-hidden="true">{ }</div>
+      <div class="floating-symbol sym-binary" aria-hidden="true">0101</div>
+      <div class="floating-symbol sym-cpu" aria-hidden="true"><i class="fa-solid fa-microchip"></i></div>
+
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Senior Computer Science Student</p>
+          <h1 class="reveal">Turning Ideas Into<br><em>Intelligent Solutions</em></h1>
+          <p class="hero-lead reveal">Technology is more than writing code; it's about understanding challenges, exploring possibilities, and creating solutions that make a meaningful difference.</p>
+          <div class="rotating-line reveal"><span>I build:</span> <strong id="rotating-word">AI solutions</strong></div>
+          <div class="hero-actions reveal">
+            <a class="button button-primary magnetic" href="#projects"><span>View my work</span><i class="fa-solid fa-arrow-down"></i></a>
+            <a class="button button-soft magnetic" href="#contact"><span>Get in touch</span><i class="fa-solid fa-paper-plane"></i></a>
+          </div>
+
+          <div class="terminal reveal" aria-label="Animated terminal">
+            <div class="terminal-bar"><i></i><i></i><i></i><span>maria@portfolio</span></div>
+            <div class="terminal-body"><span class="prompt">&gt;</span> <span id="typing-text"></span><span class="cursor">|</span></div>
+          </div>
+        </div>
+
+        <div class="portrait-column reveal">
+          <div class="portrait-wrap">
+            <div class="orbit orbit-one"><span><i class="fa-brands fa-python"></i></span></div>
+            <div class="orbit orbit-two"><span><i class="fa-solid fa-database"></i></span></div>
+            <div class="portrait-glow"></div>
+            <div class="portrait">
+              <img id="headshot" alt="Portrait of Maria Houcheimi">
+              <div class="headshot-placeholder"><i class="fa-solid fa-user"></i><span>MH</span></div>
+            </div>
+          </div>
+          <div class="info-card glass-card">
+            <div><span>Name</span><strong>Maria Houcheimi</strong></div>
+            <div><span>Program of study</span><strong>Bachelor's in Computer Science</strong><small>Beirut Arab University</small></div>
+            <div class="info-links">
+              <a id="phone-link" href="tel:+96181357403"><i class="fa-solid fa-phone"></i><span>+961 81 357 403</span></a>
+              <a id="email-link" href="mailto:mariahouchaimi8@gmail.com"><i class="fa-solid fa-envelope"></i><span>mariahouchaimi8@gmail.com</span></a>
+              <a id="linkedin-link" href="https://www.linkedin.com/in/maria-houcheimi-690254333" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-about container reveal">
+        <p>As a senior Computer Science student at Beirut Arab University, I have developed a strong interest in Artificial Intelligence, software development, and problem-solving. I enjoy approaching challenges with curiosity and analytical thinking, transforming concepts into practical applications, and exploring how emerging technologies can create smarter, more effective solutions.</p>
+        <p>Driven by continuous learning and a passion for innovation, I'm always looking to expand my knowledge, take on new challenges, and contribute to projects where technology meets real-world impact.</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="Skills marquee"><div>AI <span>·</span> Machine Learning <span>·</span> Data Mining <span>·</span> Software <span>·</span> Web <span>·</span> Python <span>·</span> Problem Solving <span>·</span> AI <span>·</span> Machine Learning <span>·</span> Data Mining <span>·</span> Software <span>·</span> Web <span>·</span> Python <span>·</span> Problem Solving <span>·</span></div></div>
+
+    <section id="reflection" class="reflection section">
+      <div class="section-orb orb-left" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-heading reveal"><p class="eyebrow">The professional journey</p><h2>Work Ready Now: <em>Course Reflection</em></h2></header>
+        <div class="timeline">
+          <article class="reflection-card glass-card reveal accent-pink"><div class="timeline-icon"><i class="fa-solid fa-compass"></i></div><div><h3>Introduction</h3><p>As a senior Computer Science student, I have spent much of my academic journey developing technical knowledge and problem-solving skills. However, the Work Ready Now course helped me recognize that succeeding in the professional world requires much more than technical ability. It gave me a new perspective on personal growth, communication, career preparation, workplace conduct, and leadership, helping me understand the professional I aspire to become.</p></div></article>
+          <article class="reflection-card glass-card reveal accent-aqua"><div class="timeline-icon"><i class="fa-solid fa-seedling"></i></div><div><h3>Personal Development</h3><p>This chapter encouraged me to recognize my strengths, identify areas for improvement, and become more intentional about my growth. It reinforced the importance of self-awareness, adaptability, and continuous learning, especially in a constantly evolving field like Computer Science.</p></div></article>
+          <article class="reflection-card glass-card reveal accent-blue"><div class="timeline-icon"><i class="fa-solid fa-comments"></i></div><div><h3>Communication Skills</h3><p>I learned that technical knowledge becomes more valuable when communicated effectively. Whether collaborating on university projects, presenting ideas, or working within a team, clear communication, active listening, and constructive feedback are essential to achieving successful outcomes.</p></div></article>
+          <article class="reflection-card glass-card reveal accent-lavender"><div class="timeline-icon"><i class="fa-solid fa-briefcase"></i></div><div><h3>Job Seeking Skills</h3><p>This chapter changed how I approach my career preparation. I learned to present my skills and projects more effectively, build a professional portfolio, and recognize the importance of networking, CV preparation, and interview skills. It encouraged me to see myself not just as a graduate-to-be, but as a future professional preparing to enter the technology industry.</p></div></article>
+          <article class="reflection-card glass-card reveal accent-periwinkle"><div class="timeline-icon"><i class="fa-solid fa-shield-halved"></i></div><div><h3>Workplace Behaviors</h3><p>I gained a better understanding of what professionalism looks like beyond technical performance. Accountability, punctuality, teamwork, respect, and adaptability are qualities that build trust and contribute to a productive working environment.</p></div></article>
+          <article class="reflection-card glass-card reveal accent-pink"><div class="timeline-icon"><i class="fa-solid fa-people-group"></i></div><div><h3>Leadership</h3><p>I realized that leadership is not necessarily about having authority; it is about taking initiative, accepting responsibility, supporting others, and contributing to shared goals. This chapter encouraged me to become more confident in expressing ideas and taking an active role in team environments.</p></div></article>
+          <article class="reflection-card glass-card reveal accent-aqua"><div class="timeline-icon"><i class="fa-solid fa-star"></i></div><div><h3>Conclusion</h3><p>Work Ready Now helped me look beyond the academic side of Computer Science and focus on the qualities that shape a successful professional. It strengthened my confidence, broadened my perspective, and reminded me that building a career is not only about what I know, but also about how I communicate, collaborate, adapt, and grow.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="documents" class="documents section">
+      <div class="container">
+        <header class="section-heading reveal"><p class="eyebrow">My career toolkit</p><h2>Job Seeking <em>Documents</em></h2></header>
+        <div class="card-grid three">
+          <article class="document-card framed-card reveal" data-link-key="professionalDevelopmentPlan"><div class="card-art"><i class="fa-solid fa-route"></i></div><h3>Professional Development Plan</h3><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+          <article class="document-card framed-card reveal" data-link-key="cv"><div class="card-art"><i class="fa-solid fa-file-lines"></i></div><h3>CV</h3><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+          <article class="document-card framed-card reveal" data-link-key="coverLetter"><div class="card-art"><i class="fa-solid fa-envelope-open-text"></i></div><h3>Cover Letter Sample</h3><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills section">
+      <div class="skills-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-heading reveal"><p class="eyebrow">What I bring</p><h2>Set of <em>Skills</em></h2></header>
+        <div class="skills-grid">
+          <article class="skill-card skill-pink reveal"><span class="skill-number">01</span><div class="skill-visual code-visual"><div class="code-window"><div><i></i><i></i><i></i></div><span><b></b>const ideas = <em>reality</em>; </span><span><b></b><em>build</em>(ideas);<i class="typing-caret"></i></span></div></div><h3>Software Development</h3><p>Through academic projects and internships, I have gained practical experience in programming, application development, and turning ideas into functional solutions. I enjoy learning new technologies and building applications that address real-world challenges.</p></article>
+          <article class="skill-card skill-aqua reveal"><span class="skill-number">02</span><div class="skill-visual neural-visual"><svg viewBox="0 0 220 130" role="img" aria-label="Animated neural network and charts"><g class="network"><line x1="35" y1="65" x2="95" y2="30"/><line x1="35" y1="65" x2="95" y2="65"/><line x1="35" y1="65" x2="95" y2="100"/><line x1="95" y1="30" x2="155" y2="65"/><line x1="95" y1="65" x2="155" y2="65"/><line x1="95" y1="100" x2="155" y2="65"/><circle cx="35" cy="65" r="8"/><circle cx="95" cy="30" r="7"/><circle cx="95" cy="65" r="7"/><circle cx="95" cy="100" r="7"/><circle cx="155" cy="65" r="10"/></g><g class="chart-bars"><rect x="175" y="90" width="7" height="20"/><rect x="186" y="78" width="7" height="32"/><rect x="197" y="68" width="7" height="42"/></g></svg></div><h3>Artificial Intelligence &amp; Data Analysis</h3><p>I have developed an interest in AI and data-driven solutions through studying Data Mining, machine learning concepts, and different learning models. I enjoy exploring how data can be transformed into meaningful insights and intelligent applications.</p></article>
+          <article class="skill-card skill-blue reveal"><span class="skill-number">03</span><div class="skill-visual puzzle-visual"><div class="puzzle-piece one"></div><div class="puzzle-piece two"></div><div class="puzzle-piece three"></div><i class="fa-solid fa-lightbulb"></i></div><h3>Analytical Thinking &amp; Problem-Solving</h3><p>I enjoy approaching challenges logically, breaking complex problems into smaller parts, and finding effective solutions. I have applied this skill through algorithmic coursework, programming assignments, and solving technical challenges during my internships.</p></article>
+          <article class="skill-card skill-lavender reveal"><span class="skill-number">04</span><div class="skill-visual growth-visual"><div class="plant"><i></i><b></b><span></span></div><div class="progress"><i></i></div></div><h3>Adaptability &amp; Continuous Learning</h3><p>I am comfortable exploring unfamiliar technologies and adapting to new environments. During my internships, I learned to approach new tasks with an open mind, use available resources effectively, and continuously improve my technical abilities.</p></article>
+          <article class="skill-card skill-periwinkle reveal"><span class="skill-number">05</span><div class="skill-visual team-visual"><svg viewBox="0 0 220 130" role="img" aria-label="Collaborative network"><line x1="45" y1="65" x2="110" y2="35"/><line x1="45" y1="65" x2="110" y2="95"/><line x1="110" y1="35" x2="175" y2="65"/><line x1="110" y1="95" x2="175" y2="65"/><circle cx="45" cy="65" r="24"/><circle cx="110" cy="35" r="24"/><circle cx="110" cy="95" r="24"/><circle cx="175" cy="65" r="24"/><text x="45" y="70">M</text><text x="110" y="40">A</text><text x="110" y="100">S</text><text x="175" y="70">T</text></svg></div><h3>Teamwork &amp; Collaboration</h3><p>My two internship experiences strengthened my ability to work effectively in professional teams. I communicate smoothly, build positive working relationships, contribute actively, and complete assigned tasks responsibly while working toward shared goals.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning" class="learning section">
+      <div class="container">
+        <header class="section-heading reveal"><p class="eyebrow">Learning beyond the classroom</p><h2>Work-Based Learning <em>Self-Reflection</em></h2></header>
+        <div class="card-grid two">
+          <article class="document-card framed-card reveal" data-link-key="informationalInterview"><div class="card-art"><i class="fa-solid fa-comments"></i></div><h3>Informational Interview Report</h3><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+          <article class="document-card framed-card reveal" data-link-key="virtualCareerReport"><div class="card-art"><i class="fa-solid fa-laptop-code"></i></div><h3>Virtual Career Exploration Project Report</h3><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="wrn" class="wrn section">
+      <div class="container">
+        <header class="section-heading reveal"><p class="eyebrow">Digital experiences</p><h2>WRN Virtual <em>Assignments</em></h2></header>
+        <div class="card-grid four" id="wrn-grid">
+          <article class="document-card framed-card reveal" data-wrn="learningStyle"><div class="card-art"><i class="fa-solid fa-palette"></i></div><h3>Learning Style and Strategy</h3><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+          <article class="document-card framed-card reveal" data-wrn="linkedin"><div class="card-art"><i class="fa-brands fa-linkedin-in"></i></div><h3>LinkedIn Profile</h3><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+          <article class="document-card framed-card reveal" data-wrn="symplicity"><div class="card-art"><i class="fa-solid fa-graduation-cap"></i></div><h3>Symplicity Account</h3><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+          <article class="document-card framed-card reveal" data-wrn="careerVideo"><div class="card-art"><i class="fa-solid fa-clapperboard"></i></div><h3>Virtual Career Exploration Video</h3><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section">
+      <div class="container">
+        <header class="section-heading reveal"><p class="eyebrow">Selected work</p><h2><em>Projects</em></h2></header>
+        <div class="card-grid three project-grid">
+          <article class="project-card framed-card reveal" data-project="renew"><div class="project-art medical"><i class="fa-solid fa-user-doctor"></i><span></span></div><h3>Medical Website for Renew Plastic and Reconstructive Surgery Center (Georgia)</h3><p>Digital presence for a medical tourism and reconstructive surgery center.</p><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+          <article class="project-card framed-card reveal" data-project="heartDisease"><div class="project-art heart"><svg viewBox="0 0 220 80" role="img" aria-label="Animated ECG heartbeat"><path d="M0 42h55l12-18 16 36 16-54 16 36h105"/></svg><i class="fa-solid fa-heart-pulse"></i></div><h3>Heart Disease Detection using AI/ML</h3><p>Intelligent risk detection through data analysis and machine learning.</p><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+          <article class="project-card framed-card reveal" data-project="timaria"><div class="project-art"><i class="fa-solid fa-bag-shopping"></i><div class="shop-spark spark-one"></div><div class="shop-spark spark-two"></div></div><h3>E-commerce Website for Timaria</h3><p>A polished shopping experience for a modern retail store.</p><a class="view-button" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i><span>View</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="certifications section">
+      <div class="award-orb" aria-hidden="true"><i class="fa-solid fa-award"></i></div>
+      <div class="container">
+        <header class="section-heading reveal"><p class="eyebrow">Milestones</p><h2><em>Certifications</em></h2></header>
+        <div class="certificate-grid">
+          <figure class="certificate-card reveal" data-certificate="jaber"><div class="certificate-frame"><span class="ribbon"><i class="fa-solid fa-award"></i></span><img alt="Jaber Consulting internship certificate for Generative AI Implementation"></div><figcaption>Jaber Consulting Internship — Generative AI Implementation</figcaption></figure>
+          <figure class="certificate-card reveal" data-certificate="xpertvia"><div class="certificate-frame"><span class="ribbon"><i class="fa-solid fa-award"></i></span><img alt="Xpertvia training certificate"></div><figcaption>Xpertvia Training Certificate</figcaption></figure>
+          <figure class="certificate-card reveal" data-certificate="computronix"><div class="certificate-frame"><span class="ribbon"><i class="fa-solid fa-award"></i></span><img alt="Computronics S.A.R.L. internship certificate"></div><figcaption>Computronics S.A.R.L. Internship — Computer Science</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="contact-aurora" aria-hidden="true"></div>
+      <div class="container contact-inner">
+        <p class="eyebrow reveal">Start a conversation</p>
+        <h2 class="reveal">Let's build something <em>intelligent together</em></h2>
+        <div class="contact-actions reveal">
+          <a id="contact-email" class="button button-primary" href="mailto:mariahouchaimi8@gmail.com"><i class="fa-solid fa-envelope"></i><span>mariahouchaimi8@gmail.com</span></a>
+          <a id="contact-phone" class="button button-soft" href="tel:+96181357403"><i class="fa-solid fa-phone"></i><span>+961 81 357 403</span></a>
+          <a id="contact-linkedin" class="button button-soft" href="https://www.linkedin.com/in/maria-houcheimi-690254333" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner"><p>&copy; <span id="year"></span> Maria Houcheimi</p><a class="back-to-top" href="#hero" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i><span class="rocket">⌃</span></a></div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Certificate preview">
+    <button class="lightbox-close" type="button" aria-label="Close preview"><i class="fa-solid fa-xmark"></i></button>
+    <img src="" alt="">
+  </dialog>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
